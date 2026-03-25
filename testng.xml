@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="rahulshettyecommerce">
+
+<listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+
+    <parameter name="os" value="windows"/>
+    <parameter name="browser" value="chrome"/>
+    
+    <test name="LoginTest">
+        <classes>
+           <class name="TestCases.TC001_Login"/>
+            <class name="TestCases.TC002_RegisterTest"/>
+        </classes>
+    </test>
+
+</suite>
